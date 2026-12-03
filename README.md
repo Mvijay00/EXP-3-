@@ -12,10 +12,6 @@ The ownership of the product can be transferred securely.
 
 Buyers can verify the product’s authenticity.
 
-  NMAE : VIJAYARAGHAVAN M
-
-  REG NO : 212225100058
-
 
 # Program:
 ```
@@ -60,12 +56,12 @@ Ownership is transferred at every checkpoint.
 
 
 Buyers can check the authenticity before purchasing.
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/57f39d63-cd89-4eb3-bf37-a547ed723a08" />
-<img width="1917" height="921" alt="image" src="https://github.com/user-attachments/assets/35f544d1-12d0-41d5-af80-f62353ed0dd4" />
-<img width="522" height="830" alt="image" src="https://github.com/user-attachments/assets/fee90a7d-eedb-43fe-b7d1-8b5c25dfe63a" />
 
+<img width="959" height="497" alt="Screenshot 2026-11-23 142652" src="https://github.com/user-attachments/assets/f10ecf77-3dfd-4151-8784-8eae8cdb5c02" />
 
+<img width="959" height="481" alt="Screenshot 2026-11-23 142711" src="https://github.com/user-attachments/assets/76bbe43d-911f-47b2-864f-fedf62e83f7c" />
 
+<img width="959" height="493" alt="Screenshot 2026-11-23 142727" src="https://github.com/user-attachments/assets/a4264027-0067-4b96-bfc8-fea628edae11" />
 
 
 # High-Level Overview:
@@ -75,5 +71,5 @@ Helps prevent counterfeit luxury goods.
 Teaches real-world supply chain use cases.
 
 # RESULT : 
-The smart contract successfully tracks the supply chain of luxury goods, records ownership transfers, and enables buyers to verify product authenticity securely and transparently using blockchain technology.
+Thus, the smart contract that tracks the supply chain of luxury goods is successfully implemented and the output is verified.
 
